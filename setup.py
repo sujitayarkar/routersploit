@@ -23,6 +23,7 @@ setup(
         "paramiko",
         "pysnmp",
         "pycryptodome",
+        "importlib_resources>=1.3; python_version < '3.9'",
     ],
     extras_require={
         "tests": [
