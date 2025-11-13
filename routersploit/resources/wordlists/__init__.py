@@ -1,7 +1,9 @@
-import pkg_resources
+import os
 
+# Get the directory where this __init__.py file is located
+_wordlists_dir = os.path.dirname(os.path.abspath(__file__))
 
-defaults = 'file://' + pkg_resources.resource_filename(__name__, 'defaults.txt')
-passwords = 'file://' + pkg_resources.resource_filename(__name__, 'passwords.txt')
-usernames = 'file://' + pkg_resources.resource_filename(__name__, 'usernames.txt')
-snmp = 'file://' + pkg_resources.resource_filename(__name__, 'snmp.txt')
+defaults = 'file://' + os.path.join(_wordlists_dir, 'defaults.txt')
+passwords = 'file://' + os.path.join(_wordlists_dir, 'passwords.txt')
+usernames = 'file://' + os.path.join(_wordlists_dir, 'usernames.txt')
+snmp = 'file://' + os.path.join(_wordlists_dir, 'snmp.txt')
